@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.8.1"
+  version: "3.8.2"
 
 package:
   name: traefik
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/traefik/traefik/releases/download/v${{ version }}/traefik-v${{ version }}.src.tar.gz
-  sha256: 1643f6e1443c72b920b2e1860d7d07d811a80cddd3a2c9b5789e40753fe98478
+  sha256: 279b51c2a98afc5eb2abf25809e23b061d879ee93b74c606ea5f9bb262d9f4ad
   target_directory: src/github.com/traefik/traefik
 
 build:
